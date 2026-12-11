@@ -1,309 +1,280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Alin Emanuel Vlasceanu | Python Backend Developer</title>
-
-  <meta name="description" content="Portfolio of Alin Emanuel Vlasceanu, Python Developer focused on backend development, web scraping, APIs, and data systems." />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171818">
+  <meta name="description" content="Alin Emanuel Vlasceanu is a junior Python backend developer in Romania. Explore his work in marketplace automation, pricing data, API integrations, and music sharing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alin Emanuel Vlasceanu · Python Backend Developer">
+  <meta property="og:description" content="Inside four Python projects, including the production worker that syncs eMAG photos with BaseLinker.">
+  <meta property="og:url" content="https://alincqe.github.io/Portfolio/">
+  <meta property="og:image" content="https://alincqe.github.io/Portfolio/assets/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="Alin Emanuel Vlasceanu, Junior Python Backend Developer. Python, APIs and marketplace automation.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Alin Emanuel Vlasceanu · Python Backend Developer</title>
+  <link rel="icon" href="assets/av.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-
-  <div class="page-glow page-glow-one"></div>
-  <div class="page-glow page-glow-two"></div>
-
-  <header class="site-header">
-    <a href="#" class="brand">
-      <span class="brand-mark">A</span>
-      <span>Alin.dev</span>
-    </a>
-
-    <button class="menu-button" id="menuButton" aria-label="Open menu">
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav class="nav" id="nav">
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-
-    <section class="hero section">
-      <div class="hero-content reveal">
-        <p class="pill">Python Backend Developer · APIs · Data Systems</p>
-
-        <h1>
-          I build reliable Python backend systems that solve real business problems.
-        </h1>
-
-        <p class="hero-text">
-          I’m Alin Emanuel Vlasceanu, a self-taught Python developer focused on building
-          REST APIs, database-driven applications, integrations, data pipelines, and
-          backend automation using clean and maintainable code.
-        </p>
-
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M8.5 12h7M8.5 16h5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-term" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13H11l-1 9 9.5-13H13z"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.2"/><path d="M4 5.5v12c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2v-12M4 11.5c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2.6 9 5v9.6l-9 5-9-5V7.6zm0 9.9 9-5m-9 5-9-5m9 5v9.7M7.5 5.1l9 5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-4-13-3 16"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2"/><circle cx="8" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 6"/></symbol>
+    <symbol id="i-add-product" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10m-5-15v7m-3.5-3.5h7"/></symbol>
+    <symbol id="i-worker" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 8v8m4-8v8m4-8v8m4-8v8"/></symbol>
+    <symbol id="i-product-page" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20m-16-2.5h.2m2.8 0h.2m-3.5 12 4-4 3 2.5 2.5-3.5 3.5 5"/></symbol>
+    <symbol id="i-add-images" viewBox="0 0 24 24"><path d="M19 11v9H3V6h10m-7 11 4-4 3 3 2-2 2 2m1-14v6m-3-3h6"/><circle cx="7.5" cy="10" r="1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5L20 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15.5 8V5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2H8"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><path d="M9 19c-4.1 1.2-4.1-2.1-5.8-2.6M15.2 22v-3.3c0-1-.3-1.8-.8-2.3 3-.4 6.1-1.4 6.1-6.8 0-1.5-.5-2.7-1.4-3.7.1-.4.6-1.8-.1-3.7 0 0-1.1-.4-3.8 1.4a12.7 12.7 0 0 0-6.9 0C5.7 1.8 4.6 2.2 4.6 2.2c-.7 1.9-.2 3.3 0 3.7a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.1 6.4 6.1 6.8-.5.4-.9 1.2-.9 2.3V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6m4-6v6m.1-3.7c.2-2.9 4.7-3.2 4.7.3v3.4"/><circle cx="7.5" cy="7.5" r=".65" fill="currentColor"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="masthead dark">
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Alin Vlasceanu, back to top">
+          <img src="assets/av.svg" width="36" height="36" alt="">
+          <span>Alin Vlasceanu</span>
+        </a>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+        <a class="cv-link" href="CV_Alin_Emanuel_Vlasceanu.pdf" download target="_blank" rel="noopener" aria-label="Download CV">
+          <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span><span class="cv-verb">Download </span>CV</span>
+        </a>
+      </div>
+    </header>
+  </div>
+  <main id="main">
+    <section class="hero dark" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="role"><span class="prompt" aria-hidden="true">&gt;_</span> Junior Python Backend Developer</p>
+        <h1 id="hero-title">Alin Emanuel Vlasceanu<span class="accent">.</span></h1>
         <div class="hero-actions">
-          <a href="#projects" class="button primary">View Projects</a>
-          <a href="./Alin_Emanuel_Vlasceanu_CV_Professional.pdf" download class="button secondary">Download CV</a>
+          <a class="button button-primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg>Explore my work</a>
+          <a class="button button-quiet" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
         </div>
-
-        <div class="hero-stats">
-          <div>
-            <strong>6+ months</strong>
-            <span>production automation uptime</span>
-          </div>
-          <div>
-            <strong>4</strong>
-            <span>major backend projects</span>
-          </div>
-          <div>
-            <strong>Python</strong>
-            <span>main development stack</span>
-          </div>
-        </div>
+        <p class="hero-meta"><span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Romania</span></p>
       </div>
-
-      <div class="hero-card reveal">
-        <div class="terminal">
-          <div class="terminal-top">
-            <span></span><span></span><span></span>
+      <div class="stack-band" aria-label="Technologies and tools">
+        <div class="stack-window">
+          <div class="stack-track" id="technology-track">
+            <ul class="core-tools" aria-label="Technologies and tools">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Flask</li>
+              <li>REST APIs</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>SQLAlchemy</li>
+              <li>Docker</li>
+              <li>Git</li>
+              <li>GitHub Actions</li>
+              <li>Google Sheets API</li>
+              <li>Web Scraping</li>
+              <li>ETL</li>
+              <li>Render</li>
+              <li>Ollama</li>
+              <li>SMTP</li>
+            </ul>
+            <ul class="core-tools stack-copy" aria-hidden="true">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Flask</li>
+              <li>REST APIs</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>SQLAlchemy</li>
+              <li>Docker</li>
+              <li>Git</li>
+              <li>GitHub Actions</li>
+              <li>Google Sheets API</li>
+              <li>Web Scraping</li>
+              <li>ETL</li>
+              <li>Render</li>
+              <li>Ollama</li>
+              <li>SMTP</li>
+            </ul>
           </div>
-          <pre><code>$ python worker.py
-
-Loading queued jobs...
-Connecting to Google Sheets API...
-Safe lock acquired
-Scraping product images...
-Sending data to Base API...
-Job completed successfully
-
-status: production-ready</code></pre>
         </div>
+        <button class="stack-toggle" type="button" aria-label="Pause technologies animation" title="Pause technologies animation" aria-controls="technology-track" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+        </button>
       </div>
     </section>
 
-    <section class="section intro reveal">
-      <div class="section-heading">
-        <p class="eyebrow">About</p>
-        <h2>Backend-focused, business-minded, and practical.</h2>
-      </div>
+    <section class="work section-pad" id="projects" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="work-heading">Selected work<span class="period">.</span></h2>
+          <a class="text-link" href="https://github.com/AlinCqe"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>GitHub profile</a>
+        </div>
 
-      <p>
-        My strongest projects are not just tutorials. They solve real workflow problems:
-        marketplace image synchronization, competitor price tracking, lead generation,
-        website analysis, and automated outreach. I like building systems that run in the
-        background, recover from failures, and reduce manual work.
-      </p>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Featured Work</p>
-        <h2>Projects that show real engineering decisions.</h2>
-      </div>
-
-      <div class="project-showcase">
-
-        <article class="project-large reveal">
-          <div class="project-meta">
-            <span class="project-number">01</span>
-            <span class="project-type">Production Automation</span>
+        <article class="feature" id="image-sync">
+          <div class="feature-copy">
+            <p class="category"><span class="live-mark" aria-hidden="true"></span>Production automation</p>
+            <h3>eMAG image sync</h3>
+            <p>An automated system that syncs product images from eMAG to BaseLinker when new products are added.</p>
+            <details class="project-details">
+              <summary>Project details<span class="toggle-sign" aria-hidden="true"></span></summary>
+              <div><p>When a product is added in BaseLinker, its SKU is sent to my REST API hosted on Render. The API connects BaseLinker to a Python worker running in Docker. The worker uses the SKU to find the corresponding eMAG product link in Google Sheets, extracts the image links from that page, and calls the Base API to attach the photos to the product.</p>
+              <ul class="tags" aria-label="Project technologies"><li>Python</li><li>Docker</li><li>Google Sheets API</li><li>REST APIs</li></ul></div>
+            </details>
           </div>
-
-          <h3>eMAG Product Image Synchronization System</h3>
-
-          <p>
-            A production automation platform that synchronizes product images from eMAG
-            after new products are created in Base.
-          </p>
-
-          <div class="architecture">
-            <div>Base Automation</div>
-            <span>→</span>
-            <div>API Queue</div>
-            <span>→</span>
-            <div>Docker Worker</div>
-            <span>→</span>
-            <div>eMAG Scraper</div>
-            <span>→</span>
-            <div>Base API Update</div>
-          </div>
-
-          <ul class="clean-list">
-            <li>Uses Google Sheets API as the job database.</li>
-            <li>Docker workers process queued synchronization tasks.</li>
-            <li>Residential proxy infrastructure used for marketplace scraping.</li>
-            <li>Safe-lock mechanism prevents duplicate processing.</li>
-            <li>Retry and recovery logic handles failed jobs.</li>
-            <li>Running continuously in production for 6+ months.</li>
-          </ul>
-
-          <div class="tech-row">
-            <span>Python</span>
-            <span>Docker</span>
-            <span>Google Sheets API</span>
-            <span>REST APIs</span>
-            <span>Web Scraping</span>
-          </div>
+          <figure class="workflow dark" id="process" aria-labelledby="sync-caption">
+            <figcaption class="visually-hidden" id="sync-caption">Image synchronization. A product in BaseLinker sends its SKU to the API on Render. The Docker worker picks up the job, requests the eMAG product page, receives its image links, then calls the Base API to add the photos.</figcaption>
+            <div class="sync-route" id="sync-route">
+              <svg class="sync-map" viewBox="0 0 500 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <defs>
+                  <path id="sync-journey" vector-effect="non-scaling-stroke" d="
+                    M65 66 H146 Q160 66 160 80 V144
+                    V181 Q160 195 174 195 H250
+                    V235 Q250 249 264 249 H430
+                    V209 Q430 195 416 195 H250
+                    V131 Q250 117 264 117 H416 Q430 117 430 103 V66"/>
+                  <path id="sync-ports" vector-effect="non-scaling-stroke" stroke-linecap="round"
+                        d="M65 66h.01 M160 144h.01 M250 195h.01 M430 249h.01 M430 66h.01"/>
+                </defs>
+                <use class="sync-wire" href="#sync-journey"/>
+                <path class="sync-return-wire" vector-effect="non-scaling-stroke" d="M430 249 V209 Q430 195 416 195 H250"/>
+                <g class="sync-arrows" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path vector-effect="non-scaling-stroke" d="m105 62 5 4-5 4 M156 108l4 5 4-5 M201 191l5 4-5 4 M333 245l5 4-5 4 M336 113l5 4-5 4 M426 89l4-5 4 5"/>
+                  <path class="return-arrow" vector-effect="non-scaling-stroke" d="m341 191-5 4 5 4"/>
+                </g>
+                <use class="sync-port-edge" href="#sync-ports"/>
+                <use class="sync-port-core" href="#sync-ports"/>
+                <g class="sync-packet" style="offset-path: url(#sync-journey)">
+                  <path class="sync-packet-glow" vector-effect="non-scaling-stroke" d="M0 0h.01"/>
+                  <path class="sync-packet-core" vector-effect="non-scaling-stroke" d="M0 0h.01"/>
+                </g>
+              </svg>
+              <ol class="sync-stops" aria-label="Services in the image synchronization">
+                <li class="sync-add"><svg class="icon" aria-hidden="true"><use href="#i-add-product"/></svg><span>Add product</span></li>
+                <li class="sync-api"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span>API on Render</span></li>
+                <li class="sync-worker"><svg class="icon" aria-hidden="true"><use href="#i-worker"/></svg><span>Docker worker</span></li>
+                <li class="sync-page"><svg class="icon" aria-hidden="true"><use href="#i-product-page"/></svg><span>eMAG page</span></li>
+                <li class="sync-base"><svg class="icon" aria-hidden="true"><use href="#i-add-images"/></svg><span>Base API<small>Add images</small></span></li>
+              </ol>
+              <span class="sync-return-label" aria-hidden="true">Image links</span>
+            </div>
+            <button type="button" class="flow-toggle" aria-label="Pause animation" title="Pause animation" aria-controls="sync-route" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+            </button>
+          </figure>
         </article>
 
         <div class="project-grid">
-
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span class="project-number">02</span>
-              <span class="project-type">Data Platform</span>
+          <article class="project-card">
+            <div class="project-art market-art" aria-hidden="true">
+              <div class="market-chart">
+                <div class="chart-guides"></div>
+                <div class="chart-bars"><i style="--h:44%"></i><i style="--h:53%"></i><i style="--h:48%"></i><i style="--h:62%"></i><i style="--h:56%"></i><i style="--h:69%"></i><i style="--h:64%"></i><i style="--h:81%"></i><i style="--h:75%"></i><i style="--h:93%"></i><i style="--h:84%"></i><i style="--h:97%"></i></div>
+              </div>
             </div>
-            <h3>eMAG Market Intelligence Platform</h3>
-            <p>
-              Scrapes marketplace data, tracks historical prices in MongoDB,
-              and generates AI-powered pricing summaries using Ollama.
-            </p>
-            <ul class="clean-list">
-              <li>Automated eMAG product discovery.</li>
-              <li>HTML scraping plus hidden API extraction.</li>
-              <li>Historical price monitoring.</li>
-              <li>AI-based summaries for market insights.</li>
-            </ul>
-            <div class="tech-row">
-              <span>Python</span><span>MongoDB</span><span>Docker</span><span>Ollama</span>
+            <div class="project-body">
+              <p class="category">Marketplace analytics</p>
+              <h3>eMAG market intelligence</h3>
+              <p>A platform that collects and analyzes marketplace data to track prices and monitor trends over time.</p>
+              <details class="project-details">
+                <summary>Project details<span class="toggle-sign" aria-hidden="true"></span></summary>
+                <div><p>The Python pipeline discovers products and collects prices from eMAG using HTML scraping and marketplace API responses. It stores historical pricing data in MongoDB, making it possible to compare prices across dates and monitor market trends. Ollama runs locally to generate summaries that highlight relevant movements in the collected data.</p>
+                <ul class="tags" aria-label="Project technologies"><li>Python</li><li>MongoDB</li><li>Docker</li><li>Ollama</li></ul></div>
+              </details>
             </div>
           </article>
-
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span class="project-number">03</span>
-              <span class="project-type">Business Automation</span>
+          <article class="project-card">
+            <div class="project-art lead-art" aria-hidden="true">
+              <div class="lead-diagram"><span class="lead-node"><svg class="icon"><use href="#i-pin"/></svg></span><i></i><span class="lead-node"><svg class="icon"><use href="#i-code"/></svg></span><i></i><span class="lead-node end-node"><svg class="icon"><use href="#i-mail"/></svg></span></div>
             </div>
-            <h3>B2B Lead Generation & Outreach Platform</h3>
-            <p>
-              End-to-end system for discovering businesses, enriching data,
-              generating personalized emails, and scheduling outreach.
-            </p>
-            <ul class="clean-list">
-              <li>Overpass API business discovery.</li>
-              <li>Lead enrichment.</li>
-              <li>Personalized email generation.</li>
-              <li>Automated execution with GitHub Actions.</li>
-            </ul>
-            <div class="tech-row">
-              <span>Python</span><span>Overpass API</span><span>Email APIs</span><span>GitHub Actions</span>
+            <div class="project-body">
+              <p class="category">Business automation</p>
+              <h3>B2B lead discovery &amp; outreach</h3>
+              <p>An automated platform that discovers businesses, researches leads, and sends personalized outreach emails.</p>
+              <details class="project-details">
+                <summary>Project details<span class="toggle-sign" aria-hidden="true"></span></summary>
+                <div><p>The pipeline uses the Overpass API to find businesses, then analyzes their websites to add context to each lead. Ollama uses that information to generate personalized outreach emails. GitHub Actions schedules the Python script, which sends the emails through Gmail SMTP.</p>
+                <ul class="tags" aria-label="Project technologies"><li>Python</li><li>Overpass API</li><li>Gmail SMTP</li><li>GitHub Actions</li><li>Ollama</li></ul></div>
+              </details>
             </div>
           </article>
-
-          <article class="project-card reveal">
-            <div class="project-meta">
-              <span class="project-number">04</span>
-              <span class="project-type">Backend System</span>
+          <article class="project-card">
+            <div class="project-art note-art" aria-hidden="true">
+              <div class="document-stack"><span class="paper back-paper"><svg class="icon"><use href="#i-image"/></svg><i></i></span><span class="paper front-paper"><b>PDF</b><i></i><i></i><i></i></span></div>
             </div>
-            <h3>Backend Document Management System</h3>
-            <p>
-              Backend app with authentication, PDF uploads, image handling,
-              secure account management, PostgreSQL, and SQLAlchemy ORM.
-            </p>
-            <ul class="clean-list">
-              <li>User authentication.</li>
-              <li>PDF and image upload support.</li>
-              <li>Secure password/account handling.</li>
-              <li>PostgreSQL persistence layer.</li>
-            </ul>
-            <div class="tech-row">
-              <span>Python</span><span>PostgreSQL</span><span>SQLAlchemy</span>
+            <div class="project-body">
+              <p class="category">Music platform</p>
+              <h3>Note-Nest</h3>
+              <p>A web application designed to help musicians upload and share songs for free.</p>
+              <details class="project-details">
+                <summary>Project details<span class="toggle-sign" aria-hidden="true"></span></summary>
+                <div><p>I built the Flask backend with user registration and authentication, along with support for uploading PDFs and images. SQLAlchemy connects the application to PostgreSQL to store and retrieve user and song records. The backend is implemented and a basic frontend is in place. The application is still in development.</p>
+                <ul class="tags" aria-label="Project technologies"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>SQLAlchemy</li></ul></div>
+              </details>
             </div>
           </article>
-
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skills</p>
-        <h2>Tools I use to build reliable automation.</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill reveal">
-          <h3>Backend</h3>
-          <p>Python services, REST API development, database-driven applications, third-party integrations.</p>
+    <section class="about section-pad" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-layout">
+        <div class="about-copy">
+          <p class="category">About me</p>
+          <h2 id="about-heading">From CS50P<br>to production<span class="period">.</span></h2>
+          <p>Harvard’s CS50P was my introduction to Python. Since January 2024, I’ve worked independently in Romania, learning backend development through personal and freelance projects.</p>
         </div>
-        <div class="skill reveal">
-          <h3>Data & Storage</h3>
-          <p>PostgreSQL, MongoDB, Google Sheets API, structured data pipelines.</p>
-        </div>
-        <div class="skill reveal">
-          <h3>Automation</h3>
-          <p>Web scraping, job queues, workers, scheduling, retry logic, safe locks.</p>
-        </div>
-        <div class="skill reveal">
-          <h3>Infrastructure</h3>
-          <p>Docker, Linux CLI, Git, GitHub Actions, residential proxy workflows.</p>
-        </div>
-        <div class="skill reveal">
-          <h3>AI Integration</h3>
-          <p>Ollama, local LLMs, prompt-based summaries and automated analysis.</p>
-        </div>
-        <div class="skill reveal">
-          <h3>Languages</h3>
-          <p>Romanian native, Spanish native, English intermediate/B2.</p>
+        <div class="toolbox" id="skills">
+          <h3>Skills &amp; tools</h3>
+          <dl class="tool-list">
+            <div><dt>Backend</dt><dd>Python, SQL, FastAPI, Flask, REST APIs, SQLAlchemy</dd></div>
+            <div><dt>Data</dt><dd>PostgreSQL, MongoDB, web scraping, ETL pipelines, Google Sheets API</dd></div>
+            <div><dt>Tools</dt><dd>Docker, Git, GitHub Actions, Render, Ollama, Linux fundamentals</dd></div>
+            <div><dt>Languages</dt><dd>Spanish <small>(native)</small>, Romanian <small>(C2)</small>, English <small>(B2)</small></dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <section id="process" class="section process">
-      <div class="section-heading reveal">
-        <p class="eyebrow">How I Think</p>
-        <h2>I care about systems that keep working.</h2>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-step reveal">
-          <span>01</span>
-          <h3>Understand the workflow</h3>
-          <p>I start from the real business process and identify what can be automated safely.</p>
+    <section class="contact dark" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap contact-layout">
+        <div>
+          <p class="category"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Contact</p>
+          <h2 id="contact-heading">Let’s talk<br>backend<span class="accent">.</span></h2>
         </div>
-        <div class="process-step reveal">
-          <span>02</span>
-          <h3>Design the pipeline</h3>
-          <p>I split the system into queues, workers, storage, API calls, and failure recovery.</p>
-        </div>
-        <div class="process-step reveal">
-          <span>03</span>
-          <h3>Make it reliable</h3>
-          <p>I add safe locks, retries, logging, and clear execution rules to avoid broken states.</p>
+        <div class="contact-content">
+          <p>I’m looking for a junior Python backend role. If you have an opportunity or a project in mind, I’d love to hear from you.</p>
+          <div class="email-line">
+            <a id="email-address" href="mailto:alinemanuelv@gmail.com">alinemanuelv@gmail.com</a>
+            <button class="copy-button" type="button" id="copy-email" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status"></p>
+          <div class="socials">
+            <a href="https://github.com/AlinCqe"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/alin-emanuel-vlasceanu-a60a152b3/"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
         </div>
       </div>
     </section>
-
-    <section id="contact" class="section contact reveal">
-      <p class="eyebrow">Contact</p>
-      <h2>Looking for junior Python backend roles.</h2>
-      <p>
-        I’m interested in roles where I can build APIs, automation systems,
-        data pipelines, and backend tools that are useful in real business environments.
-      </p>
-
-      <div class="contact-actions">
-        <a class="button primary" href="mailto:alinemanuelv@gmail.com">Email Me</a>
-        <a class="button secondary" href="https://github.com/AlinCqe" target="_blank" rel="noopener">GitHub</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/alin-emanuel-vlasceanu-a60a152b3/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </section>
-
   </main>
-
-  <footer class="footer">
-    <p>© 2026 Alin Emanuel Vlasceanu.</p>
+  <footer class="footer dark">
+    <div class="wrap footer-inner">
+      <span class="footer-name"><img src="assets/av.svg" alt="" width="24" height="24">Alin Emanuel Vlasceanu</span>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
